@@ -1,0 +1,16 @@
+@"
+.venv/
+.venv-pqc/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.vscode/
+.idea/
+node_modules/
+frontend/dist/
+*.log
+"@ | Set-Content .gitignore
+pq-transfer.rar
+
+data/*.json
